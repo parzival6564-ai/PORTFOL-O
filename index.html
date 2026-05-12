@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Muhammet - Öz Geçmiş</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: #fafaf8;
+      color: #222;
+      max-width: 720px;
+      margin: 60px auto;
+      padding: 0 24px 80px;
+      line-height: 1.8;
+    }
+
+    /* NAVİGASYON */
+    nav {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 60px;
+      font-family: 'Courier New', monospace;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+    }
+
+    nav a {
+      color: #888;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #222;
+    }
+
+    /* BAŞLIK */
+    header {
+      margin-bottom: 60px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: normal;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    /* BÖLÜMLER */
+    section {
+      margin-bottom: 56px;
+    }
+
+    h2 {
+      font-size: 0.75rem;
+      font-family: 'Courier New', monospace;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #999;
+      margin-bottom: 20px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e8e8e4;
+    }
+
+    /* HAKKIMDA */
+    #hakkimda p {
+      color: #444;
+      margin-bottom: 12px;
+    }
+
+    /* PROJELER */
+    .proje {
+      padding: 20px 0;
+      border-bottom: 1px solid #e8e8e4;
+    }
+
+    .proje:last-child {
+      border-bottom: none;
+    }
+
+    .proje-ust {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+      gap: 12px;
+    }
+
+    .proje h3 {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .proje-yil {
+      font-size: 0.78rem;
+      color: #aaa;
+      font-family: 'Courier New', monospace;
+      white-space: nowrap;
+    }
+
+    .proje p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .proje a {
+      font-size: 0.8rem;
+      color: #888;
+      text-decoration: underline;
+      display: inline-block;
+      margin-top: 6px;
+    }
+
+    .proje a:hover {
+      color: #222;
+    }
+
+    /* DİLLER & YETENEKLer */
+    .liste {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 0;
+    }
+
+    .liste span {
+      min-width: 50%;
+      font-size: 0.9rem;
+      color: #444;
+      padding: 3px 0;
+    }
+
+    .liste span::before {
+      content: "— ";
+      color: #bbb;
+    }
+
+    /* İLETİŞİM */
+    #iletisim p {
+      color: #444;
+      margin-bottom: 8px;
+    }
+
+    #iletisim a {
+      color: #444;
+      text-decoration: underline;
+    }
+
+    #iletisim a:hover {
+      color: #222;
+    }
+
+    @media (max-width: 500px) {
+      body {
+        margin: 30px auto;
+      }
+
+      .proje-ust {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#projeler">Projeler</a>
+    <a href="#diller">Diller</a>
+    <a href="#yetenekler">Yetenekler</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+
+  <header>
+    <!--  Adı soyadı -->
+    <h1>Muhammet Emin Karaman</h1>
+    <p>Bilgisayar Mühendisliği Öğrencisi · KARABÜK</p>
+  </header>
+
+  <!-- HAKKIMDA -->
+  <section id="hakkimda">
+    <h2>Hakkımda</h2>
+
+    <p>
+      Merhaba, ben Muhammet. Web geliştirme ve yazılım alanında kendimi geliştirmeye
+      çalışan bir öğrenciyim.Karabük üniversitesi bilgisayar mühendisliği 2 sınıf öğrencisiyim.Daha cok oyun geliştirme
+      ve dizayn yönünde kendimi geliştirsemde web uygulamarı ve
+      otomasyonlar hakkında da ilerleme kat etmeyi hedefliyorum.
+    </p>
+    <p>
+      Temiz kod yazmaya ve bu yönde olabilidğince profesyonel bir şekilde gelişmeyi hedefliyorum .
+    </p>
+  </section>
+
+  <!-- PROJELER -->
+  <section id="projeler">
+    <h2>Projeler</h2>
+
+    <!--  PROJE 1 -->
+    <div class="proje">
+      <div class="proje-ust">
+        <h3>WARTOWER</h3>
+        <span class="proje-yil">2024</span>
+      </div>
+      <p>Oyuncular arası kule dikme ve yıkma mekaniklerine dayalı unity tabanlı bir online oyun tasarlıyorum .Oyunun
+        temel amacı en yüksek yapıyı oluşturmak ve diğer oyuncuların yapılarını olabiğince yıkmaya dayalı eğlenceli bir
+        oyun. </p>
+
+    </div>
+
+    <!--  PROJE 2 -->
+    <div class="proje">
+      <div class="proje-ust">
+        <h3>TOWER'S BOSS</h3>
+        <span class="proje-yil">2023</span>
+      </div>
+      <p>Belli bir kulenin katlarını geçip en üst kata ulaşmaya çalıştığın ve şampiyonunu olabildiğince geliştirip en
+        güçlü hale gerirmeyi amaçladığın single story tabanlı bir aksiyon oyunu.</p>
+
+    </div>
+
+
+
+
+
+  </section>
+
+  <!-- KULLANILAN DİLLER -->
+  <section id="diller">
+    <h2>Kullandığım Diller</h2>
+    <div class="liste">
+
+      <span>JavaScript</span>
+      <span>HTML & CSS</span>
+      <span>SQL</span>
+      <span>C#</span>
+      <span>Java</span>
+    </div>
+  </section>
+
+  <!-- YETENEKLer -->
+  <section id="yetenekler">
+    <h2>Yetenekler</h2>
+    <div class="liste">
+
+      <span>Site tasarım/dizayn</span>
+      <span>Otomasyon sistemleri</span>
+      <span>Git & GitHub</span>
+      <span>Androidstudio</span>
+      <span>Unity</span>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section id="iletisim">
+    <h2>İletişim</h2>
+
+    <p>E-posta: <a href="mailto:Parzival6564@gmail.com">Parzival6564@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/parzival6564-ai" target="_blank">github.com/parzival6564-ai</a></p>
+
+  </section>
+
+</body>
+
+</html>
